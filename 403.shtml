@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-1752YPLP7H"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-1752YPLP7H");
+    </script>
+
+    <title>403 Dilarang</title>
+    <link rel="stylesheet" href="/source-error-page/css/app.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Varela"
+    />
+    <link rel="icon" type="image/x-icon" href="../images/tsParticles-64.png" />
+  </head>
+  <body>
+    <div id="tsparticles"></div>
+    <div style="display: inline-flex">
+      <div class="images">
+        <img id="cup" src="/source-error-page/images/cup.svg" />
+        <img id="cat" src="/source-error-page/images/cat.svg" />
+      </div>
+      <div class="para">
+        <header>
+          <h2>403.</h2>
+          <h3>Sabar Yahh</h3>
+        </header>
+
+        <p>
+          Halaman Yang Kamu Tuju, Akan Dibuka Pada Tanggal 14 Agustus, Sesuai Ulang Tahun Kamu.
+          Tetap Stay Di Web <a href="www.teruntuk-almeira.my.id/met-ultah-almei">www.teruntuk-almeira.my.id/met-ultah-almei</a> yaa.
+        </p>
+
+        <a href="https://www.teruntuk-almeira.my.id"><button>Back to Homepage</button></a>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script src="/source-error-page/js/app.js"></script>
+  </body>
+</html>
